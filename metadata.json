@@ -1,0 +1,7 @@
+{
+  "name": "Nexor Live Entity",
+  "description": "A high-fidelity, interactive AI entity serving as a co-host and companion using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
